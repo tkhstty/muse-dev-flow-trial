@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Go build and test artifacts
+/bin/
+/dist/
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Local tools and temporary files
+/tmp/
+*.tmp
+*.log
+
+# Built binaries
+/check
+/check.exe
+/skillcheck
+/skillcheck.exe
+
+# Credentials and keys
+*.pem
+*.key
+id_rsa*
+credentials*
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
